@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCAM SPOT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>SCAM SPOT</h1>
+    <p>Check a suspicious message or link before you act.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <label for="message">Paste a suspicious message or link:</label>
+      <textarea id="message" rows="5" placeholder="Paste it here. Do not click the link."></textarea>
+      <div class="buttons">
+        <button id="checkButton">Check</button>
+        <button id="clearButton" class="secondary">Clear</button>
+      </div>
+      <p class="note">Your message is checked on your own device. It is not sent or saved.</p>
+    </section>
+
+    <section id="result" class="card" hidden>
+      <h2 id="verdict"></h2>
+      <div class="bar"><div id="barFill"></div></div>
+      <p id="advice"></p>
+      <h3>Why</h3>
+      <ul id="reasons"></ul>
+      <div id="tipsArea">
+        <h3>Safety tips</h3>
+        <ul id="tips"></ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>History</h2>
+      <ul id="history"></ul>
+      <button id="clearHistory" class="secondary">Clear history</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Abeeha Masood and Aman Fazil Khan, BS Cyber Security, Semester 1</p>
+    <p>This tool is a helper, not a guarantee.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
